@@ -1,0 +1,17 @@
+# Machine Learning Model Files
+*.pkl
+*.pickle
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+*.pkl
+*.pickle
+__pycache__/
+venv/
+.env
