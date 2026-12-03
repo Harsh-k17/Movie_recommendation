@@ -141,6 +141,7 @@ MCA Student | AI & Machine Learning Enthusiast
 
 - GitHub: https://github.com/Harsh-k17
 - LinkedIn: https://www.linkedin.com/in/harsh-khandagale
+- live Demo: https://movierecommendation-zjlccgfojdh5atv3kfkhse.streamlit.app/
 
 ## ⭐ Support
 
